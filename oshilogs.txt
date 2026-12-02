@@ -12,47 +12,49 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Saira =====
-[1]Saira       |16:50:22 | 01-12-2026| login OK @wsairaa | score=3830 rank=1995
-[1]Saira       |16:50:22 | 01-12-2026| serverTime=2026-12-01T16:50:22.000Z local=2026-12-01T16:50:22.778Z
+[1]Saira       |17:21:55 | 02-12-2026| login OK @wsairaa | score=3910 rank=1569
+[1]Saira       |17:21:55 | 02-12-2026| serverTime=2026-12-02T17:21:54.000Z local=2026-12-02T17:21:55.062Z
 --> [1]Saira menjalankan: Claim Daily
-[1]Saira       |16:50:24 | 01-12-2026| daily: OK +10 poin score=3840
---> [1]Saira menjalankan: Auto All Tasks (7 pending)
-[1]Saira       |16:50:25 | 01-12-2026| [1/7] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/wsairaa/status/2127806971839336410
-[1]Saira       |16:50:25 | 01-12-2026| delay 10s...
-[1]Saira       |16:50:36 | 01-12-2026| [2/7] 826c8d44 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/wsairaa/status/2127807085883808183
-[1]Saira       |16:50:36 | 01-12-2026| delay 10s...
-[1]Saira       |16:50:48 | 01-12-2026| [3/7] 72965619 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/wsairaa/status/2127807092213104954
-[1]Saira       |16:50:48 | 01-12-2026| delay 10s...
-[1]Saira       |16:51:01 | 01-12-2026| [4/7] 8d0673cc (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/wsairaa/status/2127807315661869175
-[1]Saira       |16:51:01 | 01-12-2026| delay 10s...
-[1]Saira       |16:51:13 | 01-12-2026| [5/7] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/wsairaa/status/2127807187998841122
-[1]Saira       |16:51:13 | 01-12-2026| delay 10s...
-[1]Saira       |16:51:25 | 01-12-2026| [6/7] 8ce4ff00 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/wsairaa/status/2127807198286100317
-[1]Saira       |16:51:25 | 01-12-2026| delay 10s...
-[1]Saira       |16:51:36 | 01-12-2026| [7/7] dff7095a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/wsairaa/status/2127807550181463000
-[1]Saira       |16:51:36 | 01-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Saira       |16:51:37 | 01-12-2026| [1/1] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127700602088309 | proof=https://x.com/wsairaa/status/2127807334475302704
+[1]Saira       |17:21:56 | 02-12-2026| daily: OK +10 poin score=3920
+--> [1]Saira menjalankan: Auto All Tasks (8 pending)
+[1]Saira       |17:21:57 | 02-12-2026| [1/8] d0bee7be (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/wsairaa/status/2128177584290047351
+[1]Saira       |17:21:57 | 02-12-2026| delay 10s...
+[1]Saira       |17:22:09 | 02-12-2026| [2/8] 4dbb399e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/wsairaa/status/2128177325380736130
+[1]Saira       |17:22:09 | 02-12-2026| delay 10s...
+[1]Saira       |17:22:21 | 02-12-2026| [3/8] 29889954 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/wsairaa/status/2128177430890890298
+[1]Saira       |17:22:21 | 02-12-2026| delay 10s...
+[1]Saira       |17:22:32 | 02-12-2026| [4/8] ff371c30 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/wsairaa/status/2128177496488850722
+[1]Saira       |17:22:32 | 02-12-2026| delay 10s...
+[1]Saira       |17:22:44 | 02-12-2026| [5/8] a885951c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/wsairaa/status/2128177426757008559
+[1]Saira       |17:22:44 | 02-12-2026| delay 10s...
+[1]Saira       |17:22:55 | 02-12-2026| [6/8] 00f2659d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/wsairaa/status/2128177788151063794
+[1]Saira       |17:22:55 | 02-12-2026| delay 10s...
+[1]Saira       |17:23:07 | 02-12-2026| [7/8] dffe85e8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/wsairaa/status/2128177744243592523
+[1]Saira       |17:23:07 | 02-12-2026| delay 10s...
+[1]Saira       |17:23:18 | 02-12-2026| [8/8] 38886cc5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/wsairaa/status/2128177726260349497
+[1]Saira       |17:23:18 | 02-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Saira       |17:23:19 | 02-12-2026| [1/1] d0bee7be (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128106778470854 | proof=https://x.com/wsairaa/status/2128177609872323485
 --> [1]Saira menjalankan: Watch Anime
-[1]Saira       |16:51:38 | 01-12-2026| watch: semua video sudah completed
+[1]Saira       |17:23:19 | 02-12-2026| watch: semua video sudah completed
 --> [1]Saira menjalankan: Read Article
-[1]Saira       |16:51:39 | 01-12-2026| news: 35/35 artikel selesai dibaca
-[1]Saira       |16:51:40 | 01-12-2026| mint eligibility: {"userId":"1637817397167128576","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@wsairaa","status":"submitted","revision":"f42cd5bf-5b80-4f3e-9ca5-c4b380d558b6",
-[1]Saira       |16:51:40 | 01-12-2026| news: semua artikel sudah dibaca
+[1]Saira       |17:23:20 | 02-12-2026| news: 35/35 artikel selesai dibaca
+[1]Saira       |17:23:21 | 02-12-2026| mint eligibility: {"userId":"1637817397167128576","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@wsairaa","status":"submitted","revision":"f42cd5bf-5b80-4f3e-9ca5-c4b380d558b6",
+[1]Saira       |17:23:21 | 02-12-2026| news: semua artikel sudah dibaca
 --> [1]Saira menjalankan: Quiz Anime
 --> [1]Saira menjalankan: Music Missions (realtime, bisa lama!)
-[1]Saira       |16:51:41 | 01-12-2026| music: kedua misi sudah tercapai, stop
-[1]Saira       |16:51:41 | 01-12-2026| mission music-listens-10: sudah diklaim
-[1]Saira       |16:51:41 | 01-12-2026| mission music-minutes-30: sudah diklaim
-[1]Saira       |16:51:41 | 01-12-2026| mission anime-completed-3: sudah diklaim
+[1]Saira       |17:23:22 | 02-12-2026| music: kedua misi sudah tercapai, stop
+[1]Saira       |17:23:23 | 02-12-2026| mission music-listens-10: sudah diklaim
+[1]Saira       |17:23:23 | 02-12-2026| mission music-minutes-30: sudah diklaim
+[1]Saira       |17:23:23 | 02-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Saira menjalankan: Claim Missions
-[1]Saira       |16:51:41 | 01-12-2026| mission music-listens-10: sudah diklaim
-[1]Saira       |16:51:41 | 01-12-2026| mission music-minutes-30: sudah diklaim
-[1]Saira       |16:51:41 | 01-12-2026| mission anime-completed-3: sudah diklaim
+[1]Saira       |17:23:23 | 02-12-2026| mission music-listens-10: sudah diklaim
+[1]Saira       |17:23:23 | 02-12-2026| mission music-minutes-30: sudah diklaim
+[1]Saira       |17:23:23 | 02-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Saira menjalankan: Check Eligibility
 
 --- eligibility [1]Saira ---
-  @wsairaa | score=3830 rank=1995
-  tasks    [##############------] 15/22
+  @wsairaa | score=3910 rank=1569
+  tasks    [############--------] 12/20
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -63,17 +65,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Saira menjalankan: Read Manga
-[1]Saira       |16:51:42 | 01-12-2026| manga: 0/13 chapter belum completed
+[1]Saira       |17:23:25 | 02-12-2026| manga: 0/13 chapter belum completed
 --> [1]Saira menjalankan: Get Gift
-[1]Saira       |16:51:44 | 01-12-2026| gift: 3/12 belum diterima
-[1]Saira       |16:51:44 | 01-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Saira       |16:51:47 | 01-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Saira       |16:51:49 | 01-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Saira       |17:23:27 | 02-12-2026| gift: 3/12 belum diterima
+[1]Saira       |17:23:27 | 02-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Saira       |17:23:30 | 02-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Saira       |17:23:32 | 02-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Saira menjalankan: Setup Profile
-[1]Saira       |16:51:52 | 01-12-2026| profile: bio="https://x.com/wsairaa" fav=kagura rewardAt=1791682185
-[1]Saira       |16:51:52 | 01-12-2026| profile: bonus sudah diklaim, skip
+[1]Saira       |17:23:34 | 02-12-2026| profile: bio="https://x.com/wsairaa" fav=kagura rewardAt=1791682185
+[1]Saira       |17:23:34 | 02-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Saira menjalankan: Bind Wallet
-[1]Saira       |16:51:52 | 01-12-2026| wallet: sudah terikat Bi2oYhBBey... (solana)
+[1]Saira       |17:23:35 | 02-12-2026| wallet: sudah terikat Bi2oYhBBey... (solana)
 
 == RINGKASAN ==
-- Saira: daily=claimed | tasks OK 7/8 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Saira: daily=claimed | tasks OK 9/9 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
